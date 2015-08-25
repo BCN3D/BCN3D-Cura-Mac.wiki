@@ -9,6 +9,6 @@ If you find there's any information missing, please let us know through the [iss
 ###Table of contents
 
 + [Download the latest Cura version](https://github.com/BCN3D/BCN3D-Cura-Mac/wiki/Download-the-latest-Cura-version)
-+ Installation
++ [Installation](https://github.com/BCN3D/BCN3D-Cura-Mac/wiki/Installation)
 + Using Cura for the first time
 + Updating the BCN3D Sigma firmware
