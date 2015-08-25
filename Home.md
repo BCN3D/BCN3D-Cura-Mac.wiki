@@ -4,6 +4,14 @@ Here you can find all the technical information about the downloads, installatio
 
 If you find there's any information missing, please let us know through the [issues](https://github.com/BCN3D/BCN3D-Cura-Mac/issues) section. 
 
+###Some notes about Cura
+
+Although *BCN3D Technologies* printers are compatible with many G-Code software generators, we recommend using the Cura version developed by *BCN3D Technologies*.
+
+Cura is an open source software that fits very well to the new [IDEX](http://bcn3dtechnologies.com/es/catalog/bcn3d-sigma) functionality.
+
+To provide a better printing experience, our version incorporates some changes in both the interface and functionalities. That way, we've achieved a better performance of the overall 3D Printing ecosystem.
+
 ---
 
 ###Table of contents
