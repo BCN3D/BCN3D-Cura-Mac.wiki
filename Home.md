@@ -19,4 +19,4 @@ To provide a better printing experience, our version incorporates some changes i
 + [Download the latest Cura version](https://github.com/BCN3D/BCN3D-Cura-Mac/wiki/Download-the-latest-Cura-version)
 + [Installation](https://github.com/BCN3D/BCN3D-Cura-Mac/wiki/Installation)
 + Using Cura for the first time
-+ Updating the BCN3D Sigma firmware
++ Updating the BCN3D Electronics firmware
