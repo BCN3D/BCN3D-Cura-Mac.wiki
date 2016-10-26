@@ -4,6 +4,8 @@ Here you can find all the technical information about the downloads, installatio
 
 If you find there's any information missing, please let us know through the [issues](https://github.com/BCN3D/BCN3D-Cura-Mac/issues) section. 
 
+Please refer to the [BCN3D-Cura-Windows](https://github.com/BCN3D/BCN3D-Cura-Windows/wiki) for more detailed information and tutorials !
+
 ###Some notes about Cura
 
 Although *BCN3D Technologies* printers are compatible with many G-Code software generators, we recommend using the Cura version developed by *BCN3D Technologies*.
